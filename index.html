@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__contenedor">
+
+            <div class="logo">
+                EL ARRIERO
+            </div>
+
+            <nav class="nav">
+                <a href="#">Inicio</a>
+                <a href="#">Colección</a>
+                <a href="#">Personalizá</a>
+                <a href="#">Contacto</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="lobby">
+
+            <div class="lobby-titulo">
+                <h1>Personalizá tu producto</h1>
+
+                <p>
+                    Elegí el modelo que querés personalizar y comenzá a diseñar
+                    una pieza única.
+                </p>
+            </div>
+
+            <div class="categoria">
+
+                <h2>Carteras</h2>
+
+                <div class="productos-grid">
+
+                    <article class="card-producto" data-tipo="cartera" data-modelo="sofia">
+
+                        <img src="img/sofia.jpg" alt="Cartera Sofia">
+
+                        <h3>Sofia</h3>
+
+                        <span>Personalización de colores</span>
+
+                    </article>
+
+                    <article class="card-producto" data-tipo="cartera" data-modelo="emma">
+
+                        <img src="img/emma.jpg" alt="Cartera Emma">
+
+                        <h3>Emma</h3>
+
+                        <span>Personalización de colores</span>
+
+                    </article>
+
+                    <article class="card-producto" data-tipo="cartera" data-modelo="olivia">
+
+                        <img src="img/olivia.jpg" alt="Cartera Olivia">
+
+                        <h3>Olivia</h3>
+
+                        <span>Personalización de colores</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <div class="categoria">
+
+                <h2>Billeteras</h2>
+
+                <div class="productos-grid">
+
+                    <article class="card-producto" data-tipo="grabado" data-modelo="roma">
+
+                        <img src="img/roma.jpg" alt="Billetera Roma">
+
+                        <h3>Roma</h3>
+
+                        <span>Grabado láser</span>
+
+                    </article>
+
+                    <article class="card-producto" data-tipo="grabado" data-modelo="milan">
+
+                        <img src="img/milan.jpg" alt="Billetera Milan">
+
+                        <h3>Milan</h3>
+
+                        <span>Grabado láser</span>
+
+                    </article>
+
+                    <article class="card-producto" data-tipo="grabado" data-modelo="torino">
+
+                        <img src="img/torino.jpg" alt="Billetera Torino">
+
+                        <h3>Torino</h3>
+
+                        <span>Grabado láser</span>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="personalizador-cartera">
+
+            <button class="volver">
+                ← Elegir otro producto
+            </button>
+
+            <h2 class="titulo-producto"></h2>
+
+            <div class="personalizador">
+
+                <div class="personalizador__imagen">
+
+                    <div class="producto-preview">
+
+                        <img
+                            src=""
+                            class="capa cuerpo"
+                            alt=""
+                        >
+
+                        <img
+                            src=""
+                            class="capa manija"
+                            alt=""
+                        >
+
+                        <img
+                            src=""
+                            class="capa llavero"
+                            alt=""
+                        >
+
+                    </div>
+
+                </div>
+
+                <div class="personalizador__config">
+
+                    <div class="grupo-opciones" data-parte="cuerpo">
+
+                        <h3>Color del cuerpo</h3>
+
+                        <button class="color negro" data-color="negro"></button>
+                        <button class="color marron" data-color="marron"></button>
+                        <button class="color rojo" data-color="rojo"></button>
+
+                    </div>
+
+                    <div class="grupo-opciones" data-parte="manija">
+
+                        <h3>Color de la manija</h3>
+
+                        <button class="color negro" data-color="negro"></button>
+                        <button class="color marron" data-color="marron"></button>
+                        <button class="color rojo" data-color="rojo"></button>
+
+                    </div>
+
+                    <div class="grupo-opciones" data-parte="llavero">
+
+                        <h3>Color del llavero</h3>
+
+                        <button class="color negro" data-color="negro"></button>
+                        <button class="color marron" data-color="marron"></button>
+                        <button class="color rojo" data-color="rojo"></button>
+
+                    </div>
+
+                    <button class="btn-comprar">
+                        Solicitar presupuesto
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="personalizador-grabado">
+
+            <button class="volver">
+                ← Elegir otro producto
+            </button>
+
+            <h2 class="titulo-producto"></h2>
+
+            <div class="personalizador">
+
+                <div class="personalizador__imagen">
+
+                    <div class="preview-grabado">
+
+                        <img
+                            class="imagen-principal"
+                            src=""
+                            alt=""
+                        >
+
+                        <span class="texto-grabado">
+                            
+                        </span>
+
+                    </div>
+
+                </div>
+
+                <div class="personalizador__config">
+
+                    <div class="grupo-grabado">
+
+                        <h3>Grabado láser</h3>
+
+                        <label for="grabado">
+                            Texto a grabar
+                        </label>
+
+                        <input
+                            type="text"
+                            id="grabado"
+                            maxlength="12"
+                            placeholder="Ingresá tu texto"
+                        >
+
+                        <h3>Ubicación</h3>
+
+                        <div class="opciones-ubicacion">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="ubicacion"
+                                    value="izquierda"
+                                    checked
+                                >
+                                Izquierda
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="ubicacion"
+                                    value="centro"
+                                >
+                                Centro
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="ubicacion"
+                                    value="derecha"
+                                >
+                                Derecha
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <button class="btn-comprar">
+                        Solicitar presupuesto
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    
+    <footer class="footer">
+
+        <div class="footer__contenido">
+
+            <div>
+                <h4>EL ARRIERO</h4>
+
+                <p>
+                    Artículos de cuero diseñados para acompañarte
+                    durante años.
+                </p>
+            </div>
+
+            <div>
+                <h4>Contacto</h4>
+
+                <p>info@elarriero.com</p>
+                <p>Buenos Aires, Argentina</p>
+            </div>
+
+            <div>
+                <h4>Seguinos</h4>
+
+                <p>Instagram</p>
+                <p>Facebook</p>
+            </div>
+
+        </div>
+
+    </footer>
+<script src="js/main.js"></script>
+</body>
+</html>
